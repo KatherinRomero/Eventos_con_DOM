@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+    <h1 onclick="cambiarTexto(this)">Eventos en JS</h1> <!-- "this" hace referencia al elemento que dispara el evento -->
+    <h2 id="titulo2">Haz clic para nuevo mensaje</h2>
+    <div id="mensaje"></div>
+
+    <script src="script.js"></script>
+
+    <!-- onload ejecuta la función cuando la página termina de cargar -->
+    <body onload="carga()">
+
+    <!-- onchange se ejecuta cuando hay un cambio en el elemento -->
+    <p>Selecciona una opción</p>
+    <select id="convertir" onchange="cambiar()">
+        <option value="Audi">Audi</option>
+        <option value="BMW">BMW</option>
+    </select>
+    <div id="resultado"></div>
+
+    <input type="text" onchange="convertir(this)">
+
+    <!-- onmouseover se ejecuta cuando el mouse se mueve sobre el elemento -->
+    <!-- onmouseout se ejecuta cuando el mouse sale del elemento -->
+    <div onmouseover="sobre(this)" onmouseout="fuera(this)" style="width: 330px; height: 300px; background-color: #57C7C7; margin-top: 20px;">
+        Mueve el mouse sobre y fuera de mí
+    </div>
+
+    <!-- onkeydown se ejecuta cuando se presiona una tecla -->
+    <!-- onkeyup se ejecuta cuando se suelta una tecla -->
+    <input type="text" onkeydown="presionar()" onkeyup="suelta()" placeholder="onkeydown">
+    <div id="tecla"></div>  
+
+    <!-- El evento onfocus se ejecuta cuando el elemento recibe el foco y el evento onblur se ejecuta cuando el elemento pierde el foco -->
+    <input type="text" onfocus="pink(this)" onblur="purple(this)" placeholder="onfocus y onblur">
+ 
+    <input type="text" id="convinado" placeholder="Escribe algo">
+
+    <script src="script.js"></script>
+
+</body>
+</html>
